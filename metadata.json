@@ -1,0 +1,10 @@
+{
+  "name": "Remix ALONE — Personal AI Assistant",
+  "description": "JARVIS-inspired voice-enabled personal AI assistant with real-time Gemini Live speech-to-speech translation, smart command execution, productivity management, MBBS medical study tutor, and native Android Kotlin/Jetpack Compose source project.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
